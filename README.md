@@ -1,6 +1,6 @@
 <!-- HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Matheus%20Lima&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20%C2%B7%20Sistemas%20sob%20medida%20%26%20Consultoria%20em%20TI&descSize=16&descAlignY=58&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Matheus%20Lima&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descSize=18&descAlignY=60" width="100%" />
 </p>
 
 <p align="center">
@@ -97,10 +97,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MatheusMlc06&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8&locale=pt-br" height="165" alt="Top linguagens"/>
   <img src="https://streak-stats.demolab.com?user=MatheusMlc06&theme=tokyonight&hide_border=true&border_radius=12&locale=pt_BR" height="165" alt="Streak"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MatheusMlc06&theme=tokyo-night&hide_border=true&area=true&radius=12" width="100%" alt="Gráfico de atividade"/>
 </p>
 
 ---
