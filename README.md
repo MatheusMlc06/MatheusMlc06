@@ -1,6 +1,6 @@
 <h1 align="center">Olá, eu sou o Matheus Lima 👋</h1>
 
-<hr>
+
 
 <p align="center"><b>Desenvolvedor Full Stack · Sistemas sob medida & Consultoria em TI</b></p>
 
